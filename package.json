@@ -1,0 +1,12 @@
+{
+  "name": "expense-splitter-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter demo: a zero-dependency expense splitter with who-owes-whom and CSV export.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/logic.test.mjs",
+    "test:see": "python3 tests/see.py"
+  }
+}
