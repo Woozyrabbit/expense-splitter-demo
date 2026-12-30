@@ -1,0 +1,4 @@
+eval-artifacts/
+tests/see-stderr.txt
+node_modules/
+.DS_Store
