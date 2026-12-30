@@ -1,4 +1,4 @@
 eval-artifacts/
-tests/see-stderr.txt
+tests/*stderr.txt
 node_modules/
 .DS_Store
