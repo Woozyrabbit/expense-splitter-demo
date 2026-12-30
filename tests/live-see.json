@@ -1,0 +1,164 @@
+{
+  "url": "https://woozyrabbit.github.io/expense-splitter-demo/",
+  "checks": [
+    {
+      "id": "page-title",
+      "ok": true,
+      "detail": "Expense Splitter"
+    },
+    {
+      "id": "no-console-errors-fresh-load",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "expense-blocked-with-no-people",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "payer-select-lists-three-people",
+      "ok": true,
+      "detail": "['Ana', 'Ben', 'Cara']"
+    },
+    {
+      "id": "person-rows-three",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "duplicate-person-rejected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "person-error-shown",
+      "ok": true,
+      "detail": "\"ana\" is already in the group."
+    },
+    {
+      "id": "expense-row-added",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "balances-after-dinner",
+      "ok": true,
+      "detail": "['Ana is owed 40.00', 'Ben owes 20.00', 'Cara owes 20.00']"
+    },
+    {
+      "id": "settlement-after-dinner-single-payer",
+      "ok": true,
+      "detail": "['Ben pays Ana 20.00', 'Cara pays Ana 20.00']"
+    },
+    {
+      "id": "balances-after-taxi",
+      "ok": true,
+      "detail": "['Ana is owed 30.00', 'Cara owes 30.00']"
+    },
+    {
+      "id": "settlement-after-taxi",
+      "ok": true,
+      "detail": "['Cara pays Ana 30.00']"
+    },
+    {
+      "id": "total-spent",
+      "ok": true,
+      "detail": "90.00"
+    },
+    {
+      "id": "bad-expenses-rejected",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "id": "expense-error-shown",
+      "ok": true,
+      "detail": "Amount must be a positive number, like 12.50."
+    },
+    {
+      "id": "reload-keeps-people",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "reload-keeps-expenses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "reload-keeps-balances",
+      "ok": true,
+      "detail": "['Ana is owed 30.00', 'Cara owes 30.00']"
+    },
+    {
+      "id": "localstorage-written",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "csv-textarea",
+      "ok": true,
+      "detail": "description,amount,payer\nDinner,60.00,Ana\nTaxi,30.00,Ben"
+    },
+    {
+      "id": "csv-download-content",
+      "ok": true,
+      "detail": "description,amount,payer\nDinner,60.00,Ana\nTaxi,30.00,Ben"
+    },
+    {
+      "id": "csv-download-filename",
+      "ok": true,
+      "detail": "expenses.csv"
+    },
+    {
+      "id": "remove-expense-updates",
+      "ok": true,
+      "detail": "['Ana is owed 40.00', 'Ben owes 20.00', 'Cara owes 20.00']"
+    },
+    {
+      "id": "showcase-balances-render",
+      "ok": true,
+      "detail": "{'rows': ['Ana is owed 64.67', 'Ben owes 17.33', 'Cara owes 0.02', 'Dan owes 47.32'], 'settle': ['Dan pays Ana 47.32', 'Ben pays Ana 17.33', 'Cara pays Ana 0.02']}"
+    },
+    {
+      "id": "no-horizontal-overflow-desktop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "mobile-no-horizontal-overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "mobile-balances-render",
+      "ok": true,
+      "detail": "['Ana is owed 64.67', 'Ben owes 17.33', 'Cara owes 0.02', 'Dan owes 47.32']"
+    },
+    {
+      "id": "mobile-no-console-errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "no-page-exceptions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "no-console-errors-desktop-flow",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 30,
+  "failed": 0,
+  "total": 30,
+  "console_errors": [],
+  "screenshots": [
+    "tests/shots-live/dark.png",
+    "tests/shots-live/desktop.png",
+    "tests/shots-live/mobile.png"
+  ]
+}
